@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-04T15:07:55 IST" name="BrowserSuite" finished-at="2025-08-04T15:08:05 IST" duration-ms="10216">
+    <groups>
+    </groups>
+    <test started-at="2025-08-04T15:07:55 IST" name="EdgeTest" finished-at="2025-08-04T15:08:05 IST" duration-ms="9674">
+      <class name="Day4.ParallelExecution">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:Day4.ParallelExecution@55fe41ea]" started-at="2025-08-04T15:07:55 IST" name="setup" finished-at="2025-08-04T15:07:58 IST" duration-ms="2993" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test()[pri:0, instance:Day4.ParallelExecution@55fe41ea]" started-at="2025-08-04T15:07:58 IST" name="Test" finished-at="2025-08-04T15:08:04 IST" duration-ms="6217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Day4.ParallelExecution@55fe41ea]" started-at="2025-08-04T15:08:04 IST" name="TearDown" finished-at="2025-08-04T15:08:05 IST" duration-ms="394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- Day4.ParallelExecution -->
+    </test> <!-- EdgeTest -->
+    <test started-at="2025-08-04T15:07:55 IST" name="ChromeTest" finished-at="2025-08-04T15:08:05 IST" duration-ms="10216">
+      <class name="Day4.ParallelExecution">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:Day4.ParallelExecution@47eaca72]" started-at="2025-08-04T15:07:55 IST" name="setup" finished-at="2025-08-04T15:07:58 IST" duration-ms="3090" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test()[pri:0, instance:Day4.ParallelExecution@47eaca72]" started-at="2025-08-04T15:07:58 IST" name="Test" finished-at="2025-08-04T15:08:05 IST" duration-ms="6730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:Day4.ParallelExecution@47eaca72]" started-at="2025-08-04T15:08:05 IST" name="TearDown" finished-at="2025-08-04T15:08:05 IST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- Day4.ParallelExecution -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- BrowserSuite -->
+</testng-results>
