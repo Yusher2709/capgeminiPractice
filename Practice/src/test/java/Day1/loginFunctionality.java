@@ -29,9 +29,9 @@ public class loginFunctionality {
 			String headerText = driver.findElement(By.xpath("//div[contains(@class, 'header-title')]//h6")).getText();
 
 			if (headerText.equalsIgnoreCase("dashboard")) {
-				System.out.println("Login successful. Header text: " + headerText);
+				System.out.println("successful. Header text: " + headerText);
 			} else {
-				System.out.println("Login failed. Header found: " + headerText);
+				System.out.println(" failed. Header found: " + headerText);
 			}
 
 		} catch (Exception e) {
