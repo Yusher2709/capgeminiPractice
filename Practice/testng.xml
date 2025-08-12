@@ -6,6 +6,8 @@
         <parameter name="browser" value="chrome"/>
         <classes>
             <class name="Day4.ParallelExecution"/>
+            <class name="New.browser"/>
+
         </classes>
     </test>
     <test name="EdgeTest">
